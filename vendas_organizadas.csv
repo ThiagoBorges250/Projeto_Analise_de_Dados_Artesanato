@@ -1,0 +1,419 @@
+id_venda,item,id_produto,categoria_produto,material,valor_rs,forma_pagamento,data_venda,venda_incompleta
+VEN-00003,1,PROD-00003,Panela de barro,Argila,89.9,Dinheiro,2016-10-04 09:59:03,nao
+VEN-00029,1,PROD-00032,Cesto decorativo,Madeira e folhagens,193.8,Pix,2016-10-07 17:09:56,nao
+VEN-00039,1,PROD-00041,Cesto decorativo,Madeira e folhagens,129.99,Pix,2016-10-08 14:48:08,nao
+VEN-00059,1,PROD-00061,Cesto decorativo,Madeira e folhagens,34.9,Pix,2017-01-07 00:34:47,nao
+VEN-00068,1,PROD-00069,Cesto decorativo,Madeira e folhagens,69.9,Pix,2017-01-13 11:06:56,nao
+VEN-00132,1,PROD-00131,Cesto decorativo,Madeira e folhagens,59.9,Dinheiro,2017-01-21 18:37:21,nao
+VEN-00144,1,PROD-00140,Cesto decorativo,Madeira e folhagens,64.9,Pix,2017-01-22 21:56:13,nao
+VEN-00256,1,PROD-00235,Cesto decorativo,Madeira e folhagens,46,Dinheiro,2017-02-05 11:05:44,nao
+VEN-00284,1,PROD-00252,Cesto decorativo,Madeira e folhagens,109.99,Pix,2017-02-07 11:34:57,nao
+VEN-00314,1,PROD-00274,Cesto decorativo,Madeira e folhagens,20.99,Pix,2017-02-09 14:18:34,nao
+VEN-00385,1,PROD-00323,Cesto decorativo,Madeira e folhagens,89.99,Pix,2017-02-15 19:29:14,nao
+VEN-00414,1,PROD-00347,Cesto decorativo,Madeira e folhagens,149.8,Dinheiro,2017-02-19 01:28:47,nao
+VEN-00543,1,PROD-00274,Cesto decorativo,Madeira e folhagens,40,Dinheiro,2017-03-03 08:55:57,nao
+VEN-00546,1,PROD-00274,Cesto decorativo,Madeira e folhagens,40,Pix,2017-03-03 09:47:48,nao
+VEN-00546,2,PROD-00274,Cesto decorativo,Madeira e folhagens,40,Pix,2017-03-03 09:47:48,nao
+VEN-00582,1,PROD-00274,Cesto decorativo,Madeira e folhagens,40,Pix,2017-03-04 21:29:01,nao
+VEN-00597,1,PROD-00458,Panela de barro,Argila,79.99,Dinheiro,2017-03-05 21:24:53,nao
+VEN-00677,1,PROD-00174,Cesto decorativo,Madeira e folhagens,176.99,Dinheiro,2017-03-10 16:59:14,nao
+VEN-00724,1,PROD-00550,Cesto decorativo,Madeira e folhagens,59,Dinheiro,2017-03-13 23:46:04,nao
+VEN-00730,1,PROD-00331,Panela de barro,Argila,49,Pix,2017-03-14 11:32:40,nao
+VEN-00744,1,PROD-00559,Cesto decorativo,Madeira e folhagens,45.9,Pix,2017-03-15 00:17:58,nao
+VEN-00827,1,PROD-00608,Panela de barro,Argila,152.72,Pix,2017-03-20 21:54:34,nao
+VEN-00871,1,PROD-00458,Panela de barro,Argila,84.99,Dinheiro,2017-03-23 21:33:09,nao
+VEN-00871,2,PROD-00458,Panela de barro,Argila,84.99,Dinheiro,2017-03-23 21:33:09,nao
+VEN-00881,1,PROD-00458,Panela de barro,Argila,84.99,Pix,2017-03-24 21:27:35,nao
+VEN-00891,1,PROD-00643,Cesto decorativo,Madeira e folhagens,199,Pix,2017-03-25 09:08:41,nao
+VEN-00938,1,PROD-00668,Cesto decorativo,Madeira e folhagens,10.9,Pix,2017-03-28 08:49:17,nao
+VEN-00944,1,PROD-00458,Panela de barro,Argila,84.99,Pix,2017-03-28 14:27:14,nao
+VEN-00992,1,PROD-00702,Panela de barro,Argila,22.2,Dinheiro,2017-04-01 17:24:26,nao
+VEN-01022,1,PROD-00458,Panela de barro,Argila,84.99,Dinheiro,2017-04-04 10:41:08,nao
+VEN-01022,2,PROD-00458,Panela de barro,Argila,84.99,Dinheiro,2017-04-04 10:41:08,nao
+VEN-01032,1,PROD-00458,Panela de barro,Argila,84.99,Dinheiro,2017-04-05 00:20:50,nao
+VEN-01100,1,PROD-00764,Cesto decorativo,Madeira e folhagens,69.9,Pix,2017-04-11 14:27:51,nao
+VEN-01135,1,PROD-00777,Panela de barro,Argila,25,Dinheiro,2017-04-16 16:59:40,nao
+VEN-01262,1,PROD-00850,Panela de barro,Argila,55,Pix,2017-04-26 20:47:50,nao
+VEN-01311,1,PROD-00458,Panela de barro,Argila,84.99,Pix,2017-04-30 19:48:20,nao
+VEN-01361,1,PROD-00908,Painel de mosaico,Argila,69.9,Dinheiro,2017-05-03 10:28:56,nao
+VEN-01426,1,PROD-00206,Cesto decorativo,Madeira e folhagens,148,Pix,2017-05-07 11:24:29,nao
+VEN-01430,1,PROD-00943,Panela de barro,Argila,8.9,Pix,2017-05-07 13:05:13,nao
+VEN-01462,1,PROD-00964,Panela de barro,Argila,14.14,Pix,2017-05-08 17:30:15,nao
+VEN-01475,1,PROD-00971,Cesto decorativo,Madeira e folhagens,19.9,Pix,2017-05-09 16:33:36,nao
+VEN-01475,2,PROD-00971,Cesto decorativo,Madeira e folhagens,19.9,Pix,2017-05-09 16:33:36,nao
+VEN-01534,1,PROD-01000,Panela de barro,Argila,90,Dinheiro,2017-05-14 19:28:30,nao
+VEN-01555,1,PROD-01013,Cesto decorativo,Madeira e folhagens,39.9,Pix,2017-05-15 17:04:10,nao
+VEN-01588,1,PROD-00652,Panela de barro,Argila,89.18,Pix,2017-05-16 19:29:29,nao
+VEN-01590,1,PROD-00608,Panela de barro,Argila,152.72,Pix,2017-05-16 20:39:33,nao
+VEN-01631,1,PROD-01045,Cesto decorativo,Madeira e folhagens,251.8,Pix,2017-05-18 13:08:58,nao
+VEN-01639,1,PROD-00908,Painel de mosaico,Argila,69.9,Pix,2017-05-18 16:12:53,nao
+VEN-01661,2,PROD-01064,Cesto decorativo,Madeira e folhagens,26,Pix,2017-05-19 18:13:52,nao
+VEN-01670,1,PROD-00458,Panela de barro,Argila,89.99,Dinheiro,2017-05-20 13:22:52,nao
+VEN-01716,1,PROD-00458,Panela de barro,Argila,89.99,Dinheiro,2017-05-22 21:16:37,nao
+VEN-01759,1,PROD-00380,Cesto decorativo,Madeira e folhagens,44.9,Dinheiro,2017-05-25 15:15:29,nao
+VEN-01763,1,PROD-01000,Panela de barro,Argila,92.5,Pix,2017-05-25 20:02:05,nao
+VEN-01776,1,PROD-00407,Cesto decorativo,Madeira e folhagens,19.9,Pix,2017-05-26 23:29:07,nao
+VEN-01787,1,PROD-01000,Panela de barro,Argila,92.5,Pix,2017-05-28 16:05:32,nao
+VEN-01791,1,PROD-01000,Panela de barro,Argila,92.5,Dinheiro,2017-05-28 19:04:17,nao
+VEN-01826,1,PROD-01019,Panela de barro,Argila,34.9,Pix,2017-05-29 22:06:23,nao
+VEN-01838,1,PROD-01148,Panela de barro,Argila,46.9,Pix,2017-05-30 15:45:37,nao
+VEN-01844,1,PROD-01133,Panela de barro,Argila,50.9,Dinheiro,2017-05-30 18:06:44,nao
+VEN-01919,1,PROD-01180,Cesto decorativo,Madeira e folhagens,69.9,Pix,2017-06-04 16:08:32,nao
+VEN-01929,1,PROD-00223,Cesto decorativo,Madeira e folhagens,45.9,Pix,2017-06-05 02:27:32,nao
+VEN-01943,1,PROD-00103,Panela de barro,Argila,167.99,Pix,2017-06-05 15:51:51,nao
+VEN-01953,1,PROD-01195,Cesto decorativo,Madeira e folhagens,12.99,Dinheiro,2017-06-06 00:49:51,nao
+VEN-01957,1,PROD-00358,Cesto decorativo,Madeira e folhagens,73.35,Pix,2017-06-06 12:14:02,nao
+VEN-01998,1,PROD-01207,Estátua de cerâmica,Argila,13,Pix,2017-06-08 23:17:57,nao
+VEN-02005,1,PROD-01210,Cesto decorativo,Madeira e folhagens,95,Pix,2017-06-09 14:43:13,nao
+VEN-02007,1,PROD-00183,Cesto decorativo,Madeira e folhagens,259,Pix,2017-06-09 17:20:14,nao
+VEN-02067,1,PROD-00123,Cesto decorativo,Madeira e folhagens,47,Pix,2017-06-13 11:08:44,nao
+VEN-02073,1,PROD-00094,Cesto decorativo,Madeira e folhagens,45.9,Pix,2017-06-13 14:25:07,nao
+VEN-02088,2,PROD-01251,Cesto decorativo,Madeira e folhagens,24.9,Pix,2017-06-14 15:47:06,nao
+VEN-02114,1,PROD-01133,Panela de barro,Argila,52.9,Dinheiro,2017-06-16 22:00:17,nao
+VEN-02140,1,PROD-00712,Cesto decorativo,Madeira e folhagens,54.9,Dinheiro,2017-06-19 10:09:48,nao
+VEN-02144,1,PROD-01270,Cesto decorativo,Madeira e folhagens,79.99,Dinheiro,2017-06-19 11:03:16,nao
+VEN-02160,1,PROD-00131,Cesto decorativo,Madeira e folhagens,59.9,Pix,2017-06-19 20:22:26,nao
+VEN-02203,1,PROD-01210,Cesto decorativo,Madeira e folhagens,95,Dinheiro,2017-06-22 22:22:55,nao
+VEN-02215,1,PROD-00331,Panela de barro,Argila,49,Dinheiro,2017-06-23 17:47:51,nao
+VEN-02222,1,PROD-01297,Cesto decorativo,Madeira e folhagens,44.5,Pix,2017-06-23 21:00:20,nao
+VEN-02243,1,PROD-00458,Panela de barro,Argila,89.9,Pix,2017-06-25 13:59:03,nao
+VEN-02385,1,PROD-01133,Panela de barro,Argila,52.9,Pix,2017-07-02 14:56:13,nao
+VEN-02412,3,PROD-01367,Cesto decorativo,Madeira e folhagens,188.48,Dinheiro,2017-07-03 23:28:14,nao
+VEN-02412,4,PROD-01367,Cesto decorativo,Madeira e folhagens,188.48,Dinheiro,2017-07-03 23:28:14,nao
+VEN-02427,1,PROD-01371,Panela de barro,Argila,9.9,Pix,2017-07-04 18:25:23,nao
+VEN-02429,1,PROD-00593,Cesto decorativo,Madeira e folhagens,24.75,Dinheiro,2017-07-04 21:39:30,nao
+VEN-02434,1,PROD-01133,Panela de barro,Argila,52.9,Pix,2017-07-05 07:54:14,nao
+VEN-02448,1,PROD-01133,Panela de barro,Argila,52.9,Pix,2017-07-05 20:21:44,nao
+VEN-02533,1,PROD-00094,Cesto decorativo,Madeira e folhagens,45.9,Dinheiro,2017-07-11 09:29:14,nao
+VEN-02533,2,PROD-00094,Cesto decorativo,Madeira e folhagens,45.9,Dinheiro,2017-07-11 09:29:14,nao
+VEN-02534,1,PROD-01133,Panela de barro,Argila,52.9,Pix,2017-07-11 09:31:56,nao
+VEN-02546,1,PROD-01379,Cesto decorativo,Madeira e folhagens,8.25,Pix,2017-07-11 17:37:09,nao
+VEN-02602,1,PROD-01133,Panela de barro,Argila,52.9,Dinheiro,2017-07-15 13:49:34,nao
+VEN-02607,1,PROD-00767,Panela de barro,Argila,59.9,Dinheiro,2017-07-15 19:04:02,nao
+VEN-02675,1,PROD-01475,Panela de barro,Argila,149.9,Pix,2017-07-19 20:49:51,nao
+VEN-02788,1,PROD-00223,Cesto decorativo,Madeira e folhagens,45.9,Pix,2017-07-26 16:45:44,nao
+VEN-02821,1,PROD-01540,Cesto decorativo,Madeira e folhagens,169.9,Pix,2017-07-28 09:30:30,nao
+VEN-02824,1,PROD-01133,Panela de barro,Argila,56.9,Dinheiro,2017-07-28 12:10:15,nao
+VEN-02852,1,PROD-01553,Cesto decorativo,Madeira e folhagens,33,Pix,2017-07-29 17:39:20,nao
+VEN-02863,1,PROD-01557,Panela de barro,Argila,139.9,Pix,2017-07-30 03:53:07,nao
+VEN-02891,1,PROD-01097,Panela de barro,Argila,43.98,Pix,2017-07-31 13:06:27,nao
+VEN-02929,1,PROD-00103,Panela de barro,Argila,167.99,Pix,2017-08-02 07:26:53,nao
+VEN-02931,1,PROD-01586,Panela de barro,Argila,111.38,Pix,2017-08-02 09:49:20,nao
+VEN-02931,2,PROD-01586,Panela de barro,Argila,111.38,Pix,2017-08-02 09:49:20,nao
+VEN-02932,1,PROD-00295,Panela de barro,Argila,109.9,Pix,2017-08-02 10:12:07,nao
+VEN-02940,1,PROD-00094,Cesto decorativo,Madeira e folhagens,45.9,Pix,2017-08-02 14:17:13,nao
+VEN-02973,1,PROD-01599,Panela de barro,Argila,62.8,Pix,2017-08-04 03:06:27,nao
+VEN-03058,1,PROD-01097,Panela de barro,Argila,43.98,Pix,2017-08-07 16:45:26,nao
+VEN-03061,1,PROD-01586,Panela de barro,Argila,118.88,Pix,2017-08-07 19:39:09,nao
+VEN-03238,2,PROD-01708,Cesto decorativo,Madeira e folhagens,72.9,Pix,2017-08-16 13:10:42,nao
+VEN-03269,1,PROD-01719,Panela de barro,Argila,25,Dinheiro,2017-08-18 00:33:44,nao
+VEN-03269,2,PROD-01719,Panela de barro,Argila,25,Dinheiro,2017-08-18 00:33:44,nao
+VEN-03343,1,PROD-00094,Cesto decorativo,Madeira e folhagens,45.9,Pix,2017-08-21 15:53:41,nao
+VEN-03344,1,PROD-01660,Estátua de cerâmica,Argila,44.9,Pix,2017-08-21 16:46:51,nao
+VEN-03377,1,PROD-01767,Panela de barro,Argila,49.9,Pix,2017-08-22 20:12:44,nao
+VEN-03421,1,PROD-01791,Panela de barro,Argila,138,Dinheiro,2017-08-25 14:17:20,nao
+VEN-03504,1,PROD-01660,Estátua de cerâmica,Argila,44.9,Dinheiro,2017-08-29 22:29:48,nao
+VEN-03505,1,PROD-01831,Panela de barro,Argila,44.99,Dinheiro,2017-08-29 22:51:26,nao
+VEN-03537,1,PROD-01850,Panela de barro,Argila,49.99,Pix,2017-08-31 13:55:59,nao
+VEN-03537,2,PROD-01850,Panela de barro,Argila,49.99,Pix,2017-08-31 13:55:59,nao
+VEN-03537,3,PROD-01850,Panela de barro,Argila,49.99,Pix,2017-08-31 13:55:59,nao
+VEN-03537,4,PROD-01850,Panela de barro,Argila,49.99,Pix,2017-08-31 13:55:59,nao
+VEN-03547,1,PROD-00896,Cesto decorativo,Madeira e folhagens,98.9,Pix,2017-08-31 17:56:08,nao
+VEN-03568,1,PROD-01867,Cesto decorativo,Madeira e folhagens,34.99,Pix,2017-09-01 21:28:51,nao
+VEN-03604,1,PROD-00303,Cesto decorativo,Madeira e folhagens,109.99,Pix,2017-09-04 10:59:50,nao
+VEN-03640,1,PROD-01399,Cesto decorativo,Madeira e folhagens,78,Pix,2017-09-05 18:46:20,nao
+VEN-03655,1,PROD-01904,Cesto decorativo,Madeira e folhagens,49.9,Pix,2017-09-06 14:25:10,nao
+VEN-03707,1,PROD-00724,Cesto decorativo,Madeira e folhagens,49.7,Pix,2017-09-09 18:31:38,nao
+VEN-03725,1,PROD-01931,Cesto decorativo,Madeira e folhagens,159,Dinheiro,2017-09-10 22:32:14,nao
+VEN-03780,1,PROD-01350,Cesto decorativo,Madeira e folhagens,299,Dinheiro,2017-09-13 05:53:17,nao
+VEN-03831,1,PROD-01983,Cesto decorativo,Madeira e folhagens,119.99,Pix,2017-09-15 09:21:45,nao
+VEN-03919,1,PROD-01399,Cesto decorativo,Madeira e folhagens,78,Dinheiro,2017-09-19 22:26:27,nao
+VEN-03919,2,PROD-01399,Cesto decorativo,Madeira e folhagens,78,Dinheiro,2017-09-19 22:26:27,nao
+VEN-03957,2,PROD-00215,Cesto decorativo,Madeira e folhagens,113,Dinheiro,2017-09-21 22:01:26,sim
+VEN-03988,1,PROD-02049,Cesto decorativo,Madeira e folhagens,196.36,Pix,2017-09-24 18:37:18,nao
+VEN-04024,2,PROD-02060,Cesto decorativo,Madeira e folhagens,89.9,Dinheiro,2017-09-26 13:20:43,nao
+VEN-04052,1,PROD-01791,Panela de barro,Argila,138,Dinheiro,2017-09-27 15:58:52,nao
+VEN-04072,1,PROD-00657,Cesto decorativo,Madeira e folhagens,28,Dinheiro,2017-09-28 18:19:01,nao
+VEN-04084,1,PROD-00094,Cesto decorativo,Madeira e folhagens,45.9,Pix,2017-09-29 15:43:08,nao
+VEN-04130,1,PROD-02111,Panela de barro,Argila,252.14,Dinheiro,2017-10-02 19:16:07,nao
+VEN-04166,1,PROD-02128,Panela de barro,Argila,42,Pix,2017-10-04 18:54:46,nao
+VEN-04250,1,PROD-00896,Cesto decorativo,Madeira e folhagens,98.9,Dinheiro,2017-10-09 19:59:32,nao
+VEN-04265,1,PROD-02177,Cesto decorativo,Madeira e folhagens,15,Dinheiro,2017-10-11 07:44:31,nao
+VEN-04265,2,PROD-02177,Cesto decorativo,Madeira e folhagens,15,Dinheiro,2017-10-11 07:44:31,nao
+VEN-04295,1,PROD-02195,Cesto decorativo,Madeira e folhagens,59.9,Dinheiro,2017-10-13 01:39:09,nao
+VEN-04328,1,PROD-01133,Panela de barro,Argila,52.9,Dinheiro,2017-10-14 20:30:54,nao
+VEN-04338,1,PROD-01399,Cesto decorativo,Madeira e folhagens,78,Pix,2017-10-15 14:45:17,nao
+VEN-04425,1,PROD-02254,Cesto decorativo,Madeira e folhagens,34.9,Pix,2017-10-19 17:15:44,nao
+VEN-04491,1,PROD-00103,Panela de barro,Argila,177.99,Pix,2017-10-23 09:41:02,nao
+VEN-04498,2,PROD-00215,Cesto decorativo,Madeira e folhagens,113,Pix,2017-10-23 14:18:27,nao
+VEN-04501,1,PROD-02289,Cesto decorativo,Madeira e folhagens,14.9,Pix,2017-10-23 16:53:19,nao
+VEN-04509,1,PROD-02293,Panela de barro,Argila,159.9,Dinheiro,2017-10-23 22:08:01,nao
+VEN-04509,2,PROD-02293,Panela de barro,Argila,159.9,Dinheiro,2017-10-23 22:08:01,nao
+VEN-04554,1,PROD-01815,Cesto decorativo,Madeira e folhagens,38.4,Dinheiro,2017-10-26 12:44:45,nao
+VEN-04634,1,PROD-02196,Panela de barro,Argila,49.9,Pix,2017-10-31 09:03:33,nao
+VEN-04644,1,PROD-02343,Cesto decorativo,Madeira e folhagens,37.9,Pix,2017-10-31 14:13:14,nao
+VEN-04644,2,PROD-02343,Cesto decorativo,Madeira e folhagens,37.9,Pix,2017-10-31 14:13:14,nao
+VEN-04678,1,PROD-01815,Cesto decorativo,Madeira e folhagens,38.4,Pix,2017-11-02 22:14:17,nao
+VEN-04678,2,PROD-01815,Cesto decorativo,Madeira e folhagens,38.4,Pix,2017-11-02 22:14:17,nao
+VEN-04690,1,PROD-02361,Cesto decorativo,Madeira e folhagens,54,Dinheiro,2017-11-03 17:01:40,nao
+VEN-04710,1,PROD-01658,Cesto decorativo,Madeira e folhagens,259.9,Pix,2017-11-04 22:23:51,nao
+VEN-04801,1,PROD-00411,Panela de barro,Argila,34.9,Pix,2017-11-08 19:05:31,nao
+VEN-04831,1,PROD-02419,Panela de barro,Argila,39,Pix,2017-11-09 21:37:39,nao
+VEN-04842,1,PROD-02425,Cesto decorativo,Madeira e folhagens,26,Pix,2017-11-10 12:30:18,nao
+VEN-04914,1,PROD-01133,Panela de barro,Argila,52.9,Dinheiro,2017-11-12 22:30:37,nao
+VEN-04927,1,PROD-01464,Cesto decorativo,Madeira e folhagens,99,Pix,2017-11-13 13:47:12,nao
+VEN-04946,1,PROD-00223,Cesto decorativo,Madeira e folhagens,45.9,Dinheiro,2017-11-13 21:39:20,nao
+VEN-04959,1,PROD-02474,Cesto decorativo,Madeira e folhagens,39.99,Pix,2017-11-14 10:04:27,nao
+VEN-04988,1,PROD-02491,Cesto decorativo,Madeira e folhagens,11.24,Pix,2017-11-14 23:34:11,nao
+VEN-04988,2,PROD-02491,Cesto decorativo,Madeira e folhagens,11.24,Pix,2017-11-14 23:34:11,nao
+VEN-04988,3,PROD-02491,Cesto decorativo,Madeira e folhagens,11.24,Pix,2017-11-14 23:34:11,nao
+VEN-04988,4,PROD-02491,Cesto decorativo,Madeira e folhagens,11.24,Pix,2017-11-14 23:34:11,nao
+VEN-04988,5,PROD-02491,Cesto decorativo,Madeira e folhagens,11.24,Pix,2017-11-14 23:34:11,nao
+VEN-05005,1,PROD-00712,Cesto decorativo,Madeira e folhagens,54.9,Pix,2017-11-15 18:44:32,nao
+VEN-05008,1,PROD-01990,Panela de barro,Argila,59.9,Dinheiro,2017-11-15 19:59:14,nao
+VEN-05018,1,PROD-02390,Panela de barro,Argila,79.9,Pix,2017-11-16 12:12:12,nao
+VEN-05057,1,PROD-00896,Cesto decorativo,Madeira e folhagens,98.9,Pix,2017-11-17 19:41:49,nao
+VEN-05163,1,PROD-02552,Cesto decorativo,Madeira e folhagens,41.5,Pix,2017-11-21 14:45:07,nao
+VEN-05240,1,PROD-01883,Cesto decorativo,Madeira e folhagens,250,Pix,2017-11-24 01:25:33,nao
+VEN-05261,1,PROD-01883,Cesto decorativo,Madeira e folhagens,250,Dinheiro,2017-11-24 10:20:03,nao
+VEN-05282,1,PROD-00206,Cesto decorativo,Madeira e folhagens,148,Pix,2017-11-24 13:44:34,nao
+VEN-05306,1,PROD-01518,Panela de barro,Argila,39.99,Dinheiro,2017-11-24 16:07:06,nao
+VEN-05364,1,PROD-02630,Panela de barro,Argila,19.04,Dinheiro,2017-11-24 22:04:54,nao
+VEN-05426,1,PROD-02443,Panela de barro,Argila,49.9,Dinheiro,2017-11-25 14:01:20,nao
+VEN-05441,1,PROD-02663,Cesto decorativo,Madeira e folhagens,29.9,Pix,2017-11-25 18:19:03,nao
+VEN-05493,1,PROD-02687,Cesto decorativo,Madeira e folhagens,32.99,Pix,2017-11-26 19:11:20,nao
+VEN-05493,2,PROD-02687,Cesto decorativo,Madeira e folhagens,32.99,Pix,2017-11-26 19:11:20,nao
+VEN-05540,1,PROD-02699,Cesto decorativo,Madeira e folhagens,90,Pix,2017-11-27 12:57:35,nao
+VEN-05540,2,PROD-02699,Cesto decorativo,Madeira e folhagens,90,Pix,2017-11-27 12:57:35,nao
+VEN-05540,3,PROD-02699,Cesto decorativo,Madeira e folhagens,90,Pix,2017-11-27 12:57:35,nao
+VEN-05557,1,PROD-00103,Panela de barro,Argila,177.99,Pix,2017-11-27 19:34:44,nao
+VEN-05599,1,PROD-02722,Panela de barro,Argila,59.9,Pix,2017-11-28 15:27:09,nao
+VEN-05638,1,PROD-02734,Cesto decorativo,Madeira e folhagens,49.9,Dinheiro,2017-11-29 10:03:32,nao
+VEN-05639,1,PROD-01133,Panela de barro,Argila,52.9,Pix,2017-11-29 10:12:19,nao
+VEN-05651,1,PROD-01815,Cesto decorativo,Madeira e folhagens,38.4,Dinheiro,2017-11-29 13:47:30,nao
+VEN-05651,2,PROD-01815,Cesto decorativo,Madeira e folhagens,38.4,Dinheiro,2017-11-29 13:47:30,nao
+VEN-05651,3,PROD-01815,Cesto decorativo,Madeira e folhagens,38.4,Dinheiro,2017-11-29 13:47:30,nao
+VEN-05815,1,PROD-00206,Cesto decorativo,Madeira e folhagens,148,Pix,2017-12-04 09:42:14,nao
+VEN-05905,1,PROD-02830,Cesto decorativo,Madeira e folhagens,350,Pix,2017-12-05 23:45:26,nao
+VEN-06040,1,PROD-02877,Panela de barro,Argila,69.8,Pix,2017-12-11 18:08:36,nao
+VEN-06152,1,PROD-00123,Cesto decorativo,Madeira e folhagens,55,Dinheiro,2017-12-15 02:49:48,nao
+VEN-06162,1,PROD-01990,Panela de barro,Argila,61.9,Pix,2017-12-15 16:45:22,nao
+VEN-06198,1,PROD-00274,Cesto decorativo,Madeira e folhagens,59.49,Pix,2017-12-17 15:48:33,nao
+VEN-06255,1,PROD-02944,Cesto decorativo,Madeira e folhagens,114.9,Dinheiro,2017-12-19 19:01:13,nao
+VEN-06362,1,PROD-00274,Cesto decorativo,Madeira e folhagens,59.49,Dinheiro,2017-12-24 17:47:55,nao
+VEN-06426,1,PROD-01335,Panela de barro,Argila,89.9,Pix,2017-12-27 23:08:41,nao
+VEN-06427,1,PROD-03000,Cesto decorativo,Madeira e folhagens,79.9,Pix,2017-12-27 23:33:40,nao
+VEN-06503,1,PROD-02573,Panela de barro,Argila,72,Pix,2018-01-01 21:27:02,nao
+VEN-06549,1,PROD-01019,Panela de barro,Argila,34.9,Dinheiro,2018-01-03 13:33:18,nao
+VEN-06589,1,PROD-03053,Cesto decorativo,Madeira e folhagens,319,Dinheiro,2018-01-04 12:02:33,nao
+VEN-06690,2,PROD-03087,Cesto decorativo,Madeira e folhagens,89.9,Pix,2018-01-06 11:53:29,nao
+VEN-06804,1,PROD-01133,Panela de barro,Argila,49.9,Pix,2018-01-08 20:38:46,nao
+VEN-06992,1,PROD-01521,Cesto decorativo,Madeira e folhagens,59.9,Pix,2018-01-12 21:58:11,nao
+VEN-07052,1,PROD-03171,Cesto decorativo,Madeira e folhagens,49.9,Pix,2018-01-14 14:20:51,nao
+VEN-07153,2,PROD-02603,Panela de barro,Argila,55,Dinheiro,2018-01-16 12:38:49,nao
+VEN-07179,1,PROD-03210,Cesto decorativo,Madeira e folhagens,189.9,Dinheiro,2018-01-16 21:22:59,nao
+VEN-07198,1,PROD-03215,Flor de papel,Papel e jornal,21.6,Dinheiro,2018-01-17 10:43:45,nao
+VEN-07198,2,PROD-03215,Flor de papel,Papel e jornal,21.6,Dinheiro,2018-01-17 10:43:45,nao
+VEN-07318,1,PROD-03247,Cesto decorativo,Madeira e folhagens,359.7,Dinheiro,2018-01-20 09:20:33,nao
+VEN-07344,1,PROD-00103,Panela de barro,Argila,177.99,Pix,2018-01-21 13:45:43,nao
+VEN-07366,1,PROD-02838,Panela de barro,Argila,138,Pix,2018-01-22 00:10:59,nao
+VEN-07441,1,PROD-03279,Cesto decorativo,Madeira e folhagens,59.99,Dinheiro,2018-01-23 19:31:31,nao
+VEN-07475,1,PROD-01883,Cesto decorativo,Madeira e folhagens,250,Pix,2018-01-24 19:08:35,nao
+VEN-07478,1,PROD-01990,Panela de barro,Argila,61.9,Pix,2018-01-24 20:18:23,nao
+VEN-07483,2,PROD-02699,Cesto decorativo,Madeira e folhagens,90,Pix,2018-01-25 00:00:06,nao
+VEN-07585,1,PROD-02877,Panela de barro,Argila,69.8,Pix,2018-01-28 22:52:59,nao
+VEN-07604,1,PROD-00652,Panela de barro,Argila,89.18,Pix,2018-01-29 16:10:36,nao
+VEN-07607,1,PROD-02915,Cesto decorativo,Madeira e folhagens,139.99,Dinheiro,2018-01-29 17:02:22,nao
+VEN-07736,1,PROD-01371,Panela de barro,Argila,9.9,Pix,2018-02-03 13:38:35,nao
+VEN-07780,1,PROD-02455,Panela de barro,Argila,138,Dinheiro,2018-02-05 09:38:11,nao
+VEN-07780,2,PROD-02455,Panela de barro,Argila,138,Dinheiro,2018-02-05 09:38:11,nao
+VEN-07889,1,PROD-03129,Panela de barro,Argila,139.9,Dinheiro,2018-02-09 13:46:15,nao
+VEN-07893,1,PROD-03427,Panela de barro,Argila,165,Pix,2018-02-09 17:21:15,nao
+VEN-07963,1,PROD-00986,Cesto decorativo,Madeira e folhagens,199.99,Dinheiro,2018-02-13 06:49:11,nao
+VEN-07984,1,PROD-02553,Panela de barro,Argila,14.5,Dinheiro,2018-02-14 10:53:15,nao
+VEN-07984,2,PROD-02553,Panela de barro,Argila,14.5,Dinheiro,2018-02-14 10:53:15,nao
+VEN-08025,1,PROD-00331,Panela de barro,Argila,49,Pix,2018-02-15 06:54:26,nao
+VEN-08035,1,PROD-00652,Panela de barro,Argila,89.18,Pix,2018-02-15 11:23:40,nao
+VEN-08068,1,PROD-00986,Cesto decorativo,Madeira e folhagens,199.99,Pix,2018-02-16 11:12:03,nao
+VEN-08089,1,PROD-03483,Cesto decorativo,Madeira e folhagens,135.9,Pix,2018-02-16 22:02:09,nao
+VEN-08129,1,PROD-02384,Arranjo de flores secas,Madeira e folhagens,25.99,Dinheiro,2018-02-18 13:36:57,nao
+VEN-08152,1,PROD-03502,Panela de barro,Argila,69.89,Pix,2018-02-19 11:20:04,nao
+VEN-08152,2,PROD-03502,Panela de barro,Argila,69.89,Pix,2018-02-19 11:20:04,nao
+VEN-08152,3,PROD-03502,Panela de barro,Argila,69.89,Pix,2018-02-19 11:20:04,nao
+VEN-08152,4,PROD-03502,Panela de barro,Argila,69.89,Pix,2018-02-19 11:20:04,nao
+VEN-08224,1,PROD-01904,Cesto decorativo,Madeira e folhagens,49.9,Dinheiro,2018-02-21 06:38:47,nao
+VEN-08224,2,PROD-01904,Cesto decorativo,Madeira e folhagens,49.9,Dinheiro,2018-02-21 06:38:47,nao
+VEN-08281,2,PROD-01111,Panela de barro,Argila,17.37,Pix,2018-02-22 16:51:51,nao
+VEN-08296,1,PROD-00741,Cesto decorativo,Madeira e folhagens,49.9,Pix,2018-02-23 00:22:13,nao
+VEN-08296,2,PROD-00741,Cesto decorativo,Madeira e folhagens,49.9,Pix,2018-02-23 00:22:13,nao
+VEN-08311,1,PROD-01815,Cesto decorativo,Madeira e folhagens,38.4,Dinheiro,2018-02-23 12:46:39,nao
+VEN-08311,2,PROD-01815,Cesto decorativo,Madeira e folhagens,38.4,Dinheiro,2018-02-23 12:46:39,nao
+VEN-08439,1,PROD-01371,Panela de barro,Argila,9.9,Dinheiro,2018-02-27 16:35:46,nao
+VEN-08480,1,PROD-01133,Panela de barro,Argila,48.9,Dinheiro,2018-02-28 16:01:07,nao
+VEN-08513,1,PROD-00206,Cesto decorativo,Madeira e folhagens,148,Pix,2018-03-01 13:32:52,nao
+VEN-08903,1,PROD-02384,Arranjo de flores secas,Madeira e folhagens,29.89,Dinheiro,2018-03-13 23:54:44,nao
+VEN-08957,1,PROD-03764,Panela de barro,Argila,82,Dinheiro,2018-03-16 08:37:00,nao
+VEN-09058,1,PROD-01883,Cesto decorativo,Madeira e folhagens,250,Dinheiro,2018-03-19 22:55:23,nao
+VEN-09058,2,PROD-01883,Cesto decorativo,Madeira e folhagens,250,Dinheiro,2018-03-19 22:55:23,nao
+VEN-09062,1,PROD-03795,Cesto decorativo,Madeira e folhagens,219,Dinheiro,2018-03-19 23:51:06,nao
+VEN-09115,1,PROD-02699,Cesto decorativo,Madeira e folhagens,90,Pix,2018-03-21 10:18:04,nao
+VEN-09117,1,PROD-03815,Painel de mosaico,Argila,57,Pix,2018-03-21 10:57:19,nao
+VEN-09120,1,PROD-03816,Cesto decorativo,Madeira e folhagens,34.9,Dinheiro,2018-03-21 11:32:01,nao
+VEN-09147,1,PROD-03826,Cesto decorativo,Madeira e folhagens,124.9,Pix,2018-03-21 22:31:31,nao
+VEN-09154,1,PROD-03830,Panela de barro,Argila,57.9,Dinheiro,2018-03-22 10:15:19,nao
+VEN-09179,1,PROD-03838,Escultura em madeira,Madeira e folhagens,14.6,Dinheiro,2018-03-23 06:17:01,nao
+VEN-09199,1,PROD-03845,Cesto decorativo,Madeira e folhagens,85.51,Pix,2018-03-23 19:15:51,nao
+VEN-09225,1,PROD-02384,Arranjo de flores secas,Madeira e folhagens,29.89,Pix,2018-03-24 19:14:42,nao
+VEN-09246,1,PROD-01019,Panela de barro,Argila,34.9,Pix,2018-03-25 19:03:01,nao
+VEN-09275,1,PROD-00206,Cesto decorativo,Madeira e folhagens,148,Dinheiro,2018-03-26 19:02:57,nao
+VEN-09298,1,PROD-03875,Panela de barro,Argila,39.95,Dinheiro,2018-03-27 12:28:30,nao
+VEN-09485,1,PROD-01521,Cesto decorativo,Madeira e folhagens,59.9,Dinheiro,2018-04-03 14:23:55,nao
+VEN-09486,1,PROD-03940,Panela de barro,Argila,168.9,Pix,2018-04-03 14:25:24,nao
+VEN-09589,1,PROD-03973,Cesto decorativo,Madeira e folhagens,100,Dinheiro,2018-04-06 13:22:26,nao
+VEN-09589,2,PROD-03973,Cesto decorativo,Madeira e folhagens,100,Dinheiro,2018-04-06 13:22:26,nao
+VEN-09632,1,PROD-01883,Cesto decorativo,Madeira e folhagens,250,Dinheiro,2018-04-08 17:24:17,nao
+VEN-09679,1,PROD-03996,Panela de barro,Argila,69,Pix,2018-04-09 20:48:24,nao
+VEN-09733,1,PROD-04016,Cesto decorativo,Madeira e folhagens,18.75,Dinheiro,2018-04-11 11:43:45,nao
+VEN-09733,2,PROD-04016,Cesto decorativo,Madeira e folhagens,18.75,Dinheiro,2018-04-11 11:43:45,nao
+VEN-09769,1,PROD-04027,Panela de barro,Argila,129,Dinheiro,2018-04-12 14:34:23,nao
+VEN-09797,1,PROD-01133,Panela de barro,Argila,48.9,Pix,2018-04-13 08:28:42,nao
+VEN-09851,1,PROD-01904,Cesto decorativo,Madeira e folhagens,49.9,Pix,2018-04-14 19:05:15,nao
+VEN-09867,1,PROD-03815,Painel de mosaico,Argila,57,Pix,2018-04-15 17:21:16,nao
+VEN-09959,1,PROD-04098,Panela de barro,Argila,25,Pix,2018-04-17 15:43:38,nao
+VEN-09963,1,PROD-01883,Cesto decorativo,Madeira e folhagens,230,Pix,2018-04-17 17:42:31,nao
+VEN-09966,1,PROD-01535,Panela de barro,Argila,63.6,Pix,2018-04-17 19:19:04,nao
+VEN-09966,2,PROD-01535,Panela de barro,Argila,63.6,Pix,2018-04-17 19:19:04,nao
+VEN-10008,1,PROD-01815,Cesto decorativo,Madeira e folhagens,35,Dinheiro,2018-04-18 20:45:20,nao
+VEN-10008,2,PROD-01815,Cesto decorativo,Madeira e folhagens,35,Dinheiro,2018-04-18 20:45:20,nao
+VEN-10010,1,PROD-04098,Panela de barro,Argila,25,Pix,2018-04-18 20:57:15,nao
+VEN-10051,1,PROD-03247,Cesto decorativo,Madeira e folhagens,230,Pix,2018-04-19 14:49:55,nao
+VEN-10066,1,PROD-02838,Panela de barro,Argila,138,Dinheiro,2018-04-19 20:15:46,nao
+VEN-10115,1,PROD-03568,Panela de barro,Argila,24.98,Pix,2018-04-21 11:52:55,nao
+VEN-10170,1,PROD-04171,Panela de barro,Argila,120,Pix,2018-04-22 22:52:39,nao
+VEN-10182,1,PROD-01133,Panela de barro,Argila,48.9,Dinheiro,2018-04-23 09:30:16,nao
+VEN-10264,2,PROD-04204,Cesto decorativo,Madeira e folhagens,18.9,Pix,2018-04-25 11:37:41,nao
+VEN-10304,1,PROD-04221,Panela de barro,Argila,139,Pix,2018-04-26 14:04:20,nao
+VEN-10312,1,PROD-02455,Panela de barro,Argila,138,Pix,2018-04-26 17:11:38,nao
+VEN-10312,2,PROD-02455,Panela de barro,Argila,138,Pix,2018-04-26 17:11:38,nao
+VEN-10312,3,PROD-02455,Panela de barro,Argila,138,Pix,2018-04-26 17:11:38,nao
+VEN-10326,1,PROD-01815,Cesto decorativo,Madeira e folhagens,35,Pix,2018-04-26 23:15:26,nao
+VEN-10326,2,PROD-01815,Cesto decorativo,Madeira e folhagens,35,Pix,2018-04-26 23:15:26,nao
+VEN-10363,1,PROD-00610,Cesto decorativo,Madeira e folhagens,59.9,Pix,2018-04-28 11:28:59,nao
+VEN-10363,2,PROD-01815,Cesto decorativo,Madeira e folhagens,35,Pix,2018-04-28 11:28:59,nao
+VEN-10375,1,PROD-04204,Cesto decorativo,Madeira e folhagens,18.9,Dinheiro,2018-04-28 16:49:16,nao
+VEN-10446,1,PROD-04016,Cesto decorativo,Madeira e folhagens,18.75,Pix,2018-05-01 08:58:31,nao
+VEN-10492,1,PROD-01125,Cesto decorativo,Madeira e folhagens,69.9,Pix,2018-05-02 11:58:28,nao
+VEN-10509,1,PROD-04285,Estátua de cerâmica,Argila,37,Pix,2018-05-02 19:00:12,nao
+VEN-10586,1,PROD-04205,Panela de barro,Argila,150,Dinheiro,2018-05-04 15:24:50,nao
+VEN-10633,1,PROD-01125,Cesto decorativo,Madeira e folhagens,69.9,Dinheiro,2018-05-05 20:50:26,nao
+VEN-10636,1,PROD-01019,Panela de barro,Argila,34.9,Pix,2018-05-05 21:19:37,nao
+VEN-10636,2,PROD-01019,Panela de barro,Argila,34.9,Pix,2018-05-05 21:19:37,nao
+VEN-10640,1,PROD-04330,Panela de barro,Argila,30.9,Pix,2018-05-06 07:18:11,nao
+VEN-10655,1,PROD-01019,Panela de barro,Argila,34.9,Pix,2018-05-06 15:35:28,nao
+VEN-10715,1,PROD-04354,Cesto decorativo,Madeira e folhagens,40,Dinheiro,2018-05-07 20:27:12,nao
+VEN-10715,2,PROD-04354,Cesto decorativo,Madeira e folhagens,40,Dinheiro,2018-05-07 20:27:12,nao
+VEN-10811,1,PROD-01111,Panela de barro,Argila,17.37,Pix,2018-05-09 14:44:58,nao
+VEN-10811,2,PROD-01111,Panela de barro,Argila,17.37,Pix,2018-05-09 14:44:58,nao
+VEN-10819,1,PROD-00158,Panela de barro,Argila,59.9,Pix,2018-05-09 17:21:19,nao
+VEN-10823,1,PROD-04382,Panela de barro,Argila,39.9,Pix,2018-05-09 18:20:48,nao
+VEN-10873,1,PROD-04395,Panela de barro,Argila,174.99,Dinheiro,2018-05-10 21:55:55,nao
+VEN-10918,1,PROD-04412,Panela de barro,Argila,135,Dinheiro,2018-05-11 21:47:35,nao
+VEN-10941,1,PROD-01670,Panela de barro,Argila,139.97,Dinheiro,2018-05-12 19:00:03,nao
+VEN-10941,2,PROD-01670,Panela de barro,Argila,139.97,Dinheiro,2018-05-12 19:00:03,nao
+VEN-11056,1,PROD-03989,Estátua de cerâmica,Argila,49.99,Dinheiro,2018-05-15 15:10:39,nao
+VEN-11056,2,PROD-03989,Estátua de cerâmica,Argila,49.99,Dinheiro,2018-05-15 15:10:39,nao
+VEN-11082,1,PROD-04205,Panela de barro,Argila,150,Dinheiro,2018-05-15 20:33:55,nao
+VEN-11082,2,PROD-04205,Panela de barro,Argila,150,Dinheiro,2018-05-15 20:33:55,nao
+VEN-11082,3,PROD-04205,Panela de barro,Argila,150,Dinheiro,2018-05-15 20:33:55,nao
+VEN-11082,4,PROD-04205,Panela de barro,Argila,150,Dinheiro,2018-05-15 20:33:55,nao
+VEN-11082,5,PROD-04205,Panela de barro,Argila,150,Dinheiro,2018-05-15 20:33:55,nao
+VEN-11082,6,PROD-04205,Panela de barro,Argila,150,Dinheiro,2018-05-15 20:33:55,nao
+VEN-11084,1,PROD-01133,Panela de barro,Argila,48.9,Dinheiro,2018-05-15 20:51:47,nao
+VEN-11090,1,PROD-04382,Panela de barro,Argila,39.9,Pix,2018-05-15 22:43:45,nao
+VEN-11120,1,PROD-03996,Panela de barro,Argila,69,Dinheiro,2018-05-16 12:43:42,nao
+VEN-11286,1,PROD-04523,Cesto decorativo,Madeira e folhagens,56,Pix,2018-05-20 20:27:37,nao
+VEN-11286,2,PROD-04523,Cesto decorativo,Madeira e folhagens,56,Pix,2018-05-20 20:27:37,nao
+VEN-11286,3,PROD-04523,Cesto decorativo,Madeira e folhagens,56,Pix,2018-05-20 20:27:37,nao
+VEN-11306,1,PROD-04530,Panela de barro,Argila,17.9,Pix,2018-05-21 11:07:39,nao
+VEN-11306,2,PROD-04530,Panela de barro,Argila,17.9,Pix,2018-05-21 11:07:39,nao
+VEN-11355,1,PROD-04557,Panela de barro,Argila,139,Pix,2018-05-22 19:40:00,nao
+VEN-11464,1,PROD-01019,Panela de barro,Argila,34.9,Pix,2018-05-28 10:54:42,nao
+VEN-11492,1,PROD-01019,Panela de barro,Argila,34.9,Pix,2018-05-29 09:13:48,nao
+VEN-11561,1,PROD-01399,Cesto decorativo,Madeira e folhagens,40,Dinheiro,2018-06-01 10:55:57,nao
+VEN-11561,2,PROD-01399,Cesto decorativo,Madeira e folhagens,40,Dinheiro,2018-06-01 10:55:57,nao
+VEN-11671,1,PROD-01883,Cesto decorativo,Madeira e folhagens,230,Pix,2018-06-04 20:30:48,nao
+VEN-11699,1,PROD-01639,Cesto decorativo,Madeira e folhagens,175.8,Dinheiro,2018-06-05 17:40:18,nao
+VEN-11699,2,PROD-04693,Cesto decorativo,Madeira e folhagens,198.5,Dinheiro,2018-06-05 17:40:18,nao
+VEN-11699,3,PROD-01639,Cesto decorativo,Madeira e folhagens,175.8,Dinheiro,2018-06-05 17:40:18,nao
+VEN-11723,1,PROD-04665,Panela de barro,Argila,85.9,Pix,2018-06-06 13:24:51,nao
+VEN-11743,1,PROD-03848,Panela de barro,Argila,195,Dinheiro,2018-06-07 09:58:06,nao
+VEN-11799,1,PROD-03191,Cesto decorativo,Madeira e folhagens,167,Pix,2018-06-09 09:38:29,nao
+VEN-11814,1,PROD-04744,Cesto decorativo,Madeira e folhagens,49.9,Dinheiro,2018-06-09 17:46:29,nao
+VEN-11853,1,PROD-04764,Panela de barro,Argila,59.9,Pix,2018-06-10 19:58:49,nao
+VEN-11918,1,PROD-02097,Painel de mosaico,Argila,45.08,Dinheiro,2018-06-12 11:31:00,nao
+VEN-11997,1,PROD-04814,Panela de barro,Argila,92.4,Pix,2018-06-14 11:49:17,nao
+VEN-12047,1,PROD-04204,Cesto decorativo,Madeira e folhagens,18.9,Dinheiro,2018-06-15 20:55:35,nao
+VEN-12177,1,PROD-03226,Cesto decorativo,Madeira e folhagens,79.99,Pix,2018-06-20 16:15:41,nao
+VEN-12193,1,PROD-04721,Panela de barro,Argila,169.9,Pix,2018-06-21 10:46:55,nao
+VEN-12298,1,PROD-04933,Escultura em madeira,Madeira e folhagens,139,Pix,2018-06-25 01:10:48,nao
+VEN-12335,1,PROD-04950,Panela de barro,Argila,89,Pix,2018-06-26 11:17:35,nao
+VEN-12335,2,PROD-04950,Panela de barro,Argila,89,Pix,2018-06-26 11:17:35,nao
+VEN-12411,1,PROD-00652,Panela de barro,Argila,99.18,Dinheiro,2018-06-28 09:20:09,nao
+VEN-12461,1,PROD-03667,Cesto decorativo,Madeira e folhagens,75,Dinheiro,2018-06-29 15:06:22,nao
+VEN-12462,1,PROD-01393,Panela de barro,Argila,169,Pix,2018-06-29 15:33:41,nao
+VEN-12463,1,PROD-01815,Cesto decorativo,Madeira e folhagens,35,Pix,2018-06-29 15:57:50,nao
+VEN-12463,2,PROD-01815,Cesto decorativo,Madeira e folhagens,35,Pix,2018-06-29 15:57:50,nao
+VEN-12463,3,PROD-01815,Cesto decorativo,Madeira e folhagens,35,Pix,2018-06-29 15:57:50,nao
+VEN-12555,1,PROD-04716,Cesto decorativo,Madeira e folhagens,39,Dinheiro,2018-07-02 20:39:32,nao
+VEN-12607,1,PROD-05044,Cesto decorativo,Madeira e folhagens,139.99,Dinheiro,2018-07-04 11:48:32,nao
+VEN-12739,1,PROD-00652,Panela de barro,Argila,99.18,Pix,2018-07-10 15:07:15,nao
+VEN-12794,1,PROD-05121,Panela de barro,Argila,84.99,Pix,2018-07-13 14:52:29,nao
+VEN-12818,1,PROD-01883,Cesto decorativo,Madeira e folhagens,230,Dinheiro,2018-07-14 14:13:27,nao
+VEN-12852,1,PROD-05142,Panela de barro,Argila,39.9,Dinheiro,2018-07-16 12:00:49,nao
+VEN-12892,1,PROD-05158,Panela de barro,Argila,25,Dinheiro,2018-07-17 13:18:44,nao
+VEN-12950,1,PROD-05182,Panela de barro,Argila,66,Dinheiro,2018-07-18 20:48:34,nao
+VEN-12997,1,PROD-04721,Panela de barro,Argila,169.9,Dinheiro,2018-07-19 22:42:54,nao
+VEN-13087,1,PROD-04586,Panela de barro,Argila,36,Pix,2018-07-22 18:09:06,nao
+VEN-13119,1,PROD-05254,Cesto decorativo,Madeira e folhagens,42,Pix,2018-07-23 14:39:58,nao
+VEN-13140,1,PROD-05262,Panela de barro,Argila,14.99,Dinheiro,2018-07-23 19:04:37,nao
+VEN-13212,4,PROD-02738,Panela de barro,Argila,88,Pix,2018-07-25 01:12:50,nao
+VEN-13212,6,PROD-02738,Panela de barro,Argila,88,Pix,2018-07-25 01:12:50,nao
+VEN-13260,1,PROD-05307,Peça em cerâmica pintada,Argila,29.9,Dinheiro,2018-07-26 10:29:03,nao
+VEN-13288,1,PROD-04523,Cesto decorativo,Madeira e folhagens,60,Dinheiro,2018-07-26 23:04:47,nao
+VEN-13398,1,PROD-04443,Panela de barro,Argila,25.9,Pix,2018-07-30 11:22:32,nao
+VEN-13416,1,PROD-03198,Panela de barro,Argila,140,Pix,2018-07-30 16:32:06,nao
+VEN-13496,1,PROD-03568,Panela de barro,Argila,26.68,Pix,2018-08-01 00:29:18,nao
+VEN-13527,1,PROD-01399,Cesto decorativo,Madeira e folhagens,40,Dinheiro,2018-08-01 16:54:38,nao
+VEN-13628,1,PROD-05460,Cesto decorativo,Madeira e folhagens,269,Pix,2018-08-03 16:37:04,nao
+VEN-13744,1,PROD-03162,Panela de barro,Argila,349,Dinheiro,2018-08-06 10:23:00,nao
+VEN-13881,1,PROD-02656,Panela de barro,Argila,19.9,Dinheiro,2018-08-08 12:09:55,nao
+VEN-13881,2,PROD-02656,Panela de barro,Argila,19.9,Dinheiro,2018-08-08 12:09:55,nao
+VEN-13929,1,PROD-05566,Cesto decorativo,Madeira e folhagens,249.99,Dinheiro,2018-08-09 11:02:23,nao
+VEN-13944,1,PROD-03830,Panela de barro,Argila,64.9,Pix,2018-08-09 15:04:55,nao
+VEN-13962,1,PROD-01815,Cesto decorativo,Madeira e folhagens,38.4,Pix,2018-08-09 21:26:59,nao
+VEN-13962,3,PROD-01815,Cesto decorativo,Madeira e folhagens,38.4,Pix,2018-08-09 21:26:59,nao
+VEN-13962,4,PROD-01815,Cesto decorativo,Madeira e folhagens,38.4,Pix,2018-08-09 21:26:59,nao
+VEN-13971,1,PROD-03830,Panela de barro,Argila,64.9,Dinheiro,2018-08-10 11:23:10,nao
+VEN-13996,1,PROD-05585,Panela de barro,Argila,44.99,Pix,2018-08-10 22:21:38,nao
+VEN-14043,1,PROD-03198,Panela de barro,Argila,140,Dinheiro,2018-08-12 17:16:29,nao
+VEN-14053,1,PROD-05607,Cesto decorativo,Madeira e folhagens,34.99,Dinheiro,2018-08-12 20:10:32,nao
+VEN-14123,1,PROD-01019,Panela de barro,Argila,34.9,Pix,2018-08-14 11:40:48,nao
+VEN-14123,2,PROD-01019,Panela de barro,Argila,34.9,Pix,2018-08-14 11:40:48,nao
+VEN-14123,3,PROD-01019,Panela de barro,Argila,34.9,Pix,2018-08-14 11:40:48,nao
+VEN-14134,1,PROD-05372,Cesto decorativo,Madeira e folhagens,139,Pix,2018-08-14 15:00:06,nao
+VEN-14146,1,PROD-05597,Centro de mesa,Madeira e folhagens,149.9,Dinheiro,2018-08-14 18:06:34,nao
+VEN-14158,1,PROD-03996,Panela de barro,Argila,69,Dinheiro,2018-08-14 22:21:43,nao
+VEN-14162,1,PROD-04474,Panela de barro,Argila,139,Dinheiro,2018-08-14 23:12:54,nao
+VEN-14221,1,PROD-05668,Panela de barro,Argila,89.99,Pix,2018-08-16 02:24:08,nao
+VEN-14246,1,PROD-05680,Cesto decorativo,Madeira e folhagens,83.81,Dinheiro,2018-08-16 13:57:44,nao
+VEN-14283,1,PROD-03667,Cesto decorativo,Madeira e folhagens,79.9,Dinheiro,2018-08-17 10:10:31,nao
+VEN-14294,1,PROD-01326,Cesto decorativo,Madeira e folhagens,59.9,Dinheiro,2018-08-17 15:11:21,nao
+VEN-14295,1,PROD-03830,Panela de barro,Argila,64.9,Pix,2018-08-17 15:20:30,nao
+VEN-14297,1,PROD-03830,Panela de barro,Argila,64.9,Pix,2018-08-17 15:43:32,nao
+VEN-14321,1,PROD-01883,Cesto decorativo,Madeira e folhagens,230,Pix,2018-08-18 11:41:38,nao
+VEN-14454,1,PROD-05489,Panela de barro,Argila,79,Pix,2018-08-21 17:43:47,nao
+VEN-14542,1,PROD-05559,Escultura em madeira,Madeira e folhagens,97.5,Dinheiro,2018-08-25 01:54:44,nao
+VEN-14571,1,PROD-05054,Panela de barro,Argila,34,Dinheiro,2018-08-27 19:39:33,nao
+VEN-14575,1,PROD-05802,Panela de barro,Argila,201.9,Pix,2018-08-27 23:12:55,nao
+VEN-14576,1,PROD-05709,Panela de barro,Argila,49.9,Pix,2018-08-27 23:31:47,nao
+VEN-14584,1,PROD-05807,Centro de mesa,Madeira e folhagens,24.9,Dinheiro,2018-08-29 14:52:00,nao
