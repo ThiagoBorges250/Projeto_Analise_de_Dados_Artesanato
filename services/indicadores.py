@@ -21,6 +21,7 @@ def vendas_resumo(vendas):
     return {
         "faturamento": receita,
         "total_vendas": transacoes,
+        "itens_registrados": len(vendas),
         "ticket_medio": receita / transacoes if transacoes else None,
         "quantidade": soma_completa(vendas["quantidade"]),
         "lucro_bruto": receita - vendas["custo_item"].sum()
