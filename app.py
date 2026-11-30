@@ -545,7 +545,6 @@ def main():
         st.html('<div class="marca">Arte e<br>Criatividade</div>')
         for pagina in paginas:
             st.page_link(pagina)
-        st.caption("Vendas e estoque históricos")
     selecionada.run()
 
 
