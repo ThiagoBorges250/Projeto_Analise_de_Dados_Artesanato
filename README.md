@@ -32,6 +32,3 @@ python -m streamlit run app.py
 
 Para reproduzir a análise de vendas, abra o notebook no Colab ou VS Code e execute todas as células (requer pandas, matplotlib e seaborn).
 
-## Colaboração
-
-Utilize branches separadas e Pull Requests para revisar alterações antes de integrar à main.
